@@ -46,3 +46,12 @@ class Cashier {
  * Cashier obj = new Cashier(n, discount, products, prices);
  * double param_1 = obj.getBill(product,amount);
  */
+
+
+/*
+Complexity: 
+    Time complexity: 
+        O(P) for initialization; O(M) per getBill() call.
+    Space complexity: 
+    O(P) for initialization; O(1) auxiliary space per getBill() call.
+*/
