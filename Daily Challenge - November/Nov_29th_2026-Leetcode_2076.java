@@ -72,6 +72,13 @@ class Solution {
     }
 }
 
+/*
+Complexity:
+  Time complexity:
+      O(n2/64+R+Qn/64)​
+  Space complexity: 
+      O(n2)​
+*/
 
 APPROACH II: 
     // Using Union Find 
