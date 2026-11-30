@@ -162,4 +162,15 @@ APPROACH II:
         }
     }
 }
+
+/* 
+Complexity:
+ Let n be the number of people, m be the length of restrictions, q be the length of requests, and α(⋅) be the inverse Ackermann function, 
+ which represents the amortized time complexity of a union-find operation with path compression and union by rank.
   
+    Time complexity: 
+        O(n+q⋅m⋅α(n)).
+
+    Space complexity:
+        O(n).
+*/
