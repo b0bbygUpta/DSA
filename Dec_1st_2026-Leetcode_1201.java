@@ -42,3 +42,12 @@ class Solution {
         return (a/gcd(a,b))*b;
     }
 }
+
+/*
+Complexity:
+    Time complexity:
+        O(log V + log C)
+          Where V=2×10^9 be the upper bound of the binary search, and let C=max(a,b,c), where a, b, and c are the given divisors.
+    Space complexity:
+        O(1)
+*/
