@@ -20,3 +20,9 @@ class Solution {
         return sb.toString();
     }
 }
+
+Complexity
+  Time 
+    O(n)
+  Space 
+    O(n)
