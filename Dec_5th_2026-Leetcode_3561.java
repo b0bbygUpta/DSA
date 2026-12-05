@@ -39,16 +39,12 @@ class Solution {
             if(!st.isEmpty()){
                 int d=Math.abs(st.peek()-c);
                 if(d == 1 || d == 25){
-                    // st.deleteCharAt(st.length()-1);
                     st.pop();
                     continue;
                 }
             }
             st.push(c);
         }
-        // return st.toString();
-        // return help(st);
-
         return st.isEmpty()?"":help(st);
     }
     private String help(Stack<Character> st){
@@ -61,3 +57,8 @@ class Solution {
     }
 }
 
+Complexity
+  Time
+    O(n)
+  Space 
+    O(n)
