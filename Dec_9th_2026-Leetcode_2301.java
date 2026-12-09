@@ -35,3 +35,23 @@ Complexity
     O(q+nm)
   Space 
     O(Mod(sigma) + min(q,Mod(sigma)^sq));
+
+APPROACH II 
+  Using 2D boolean Array + Sliding Window
+  
+class Solution {
+    public boolean matchReplacement(String s, String sub, char[][] mappings) {
+        boolean[][] ok=new boolean[128][128];
+        for(char[] x: mappings) ok[x[0]][x[1]]=true;
+        for(int i=0;i+sub.length()<=s.length();i++){
+            int j=0;
+            while(j<sub.length()){
+                char a=sub.charAt(j), b=s.charAt(i+j);
+                if(a != b && !ok[a][b]) break;
+                j++;
+            }
+            if(j == sub.length()) return true;
+        }
+        return false;
+    }
+}
