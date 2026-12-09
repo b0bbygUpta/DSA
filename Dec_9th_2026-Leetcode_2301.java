@@ -55,3 +55,9 @@ class Solution {
         return false;
     }
 }
+
+Complexity 
+  Time 
+    O(q+nm)
+  Space 
+    O(1)
