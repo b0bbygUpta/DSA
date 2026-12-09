@@ -29,3 +29,9 @@ class Solution {
         return false;
     }
 }
+
+Complexity 
+  Time 
+    O(q+nm)
+  Space 
+    O(Mod(sigma) + min(q,Mod(sigma)^sq));
