@@ -17,3 +17,9 @@ class Solution {
         return nums;
     }
 }
+
+Complexity
+  Time 
+    O(n)
+  Space 
+    O(1)
