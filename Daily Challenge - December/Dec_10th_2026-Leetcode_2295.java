@@ -19,6 +19,7 @@ class Solution {
 }
 
 Complexity
+  Let 'n' be the length of nums
   Time 
     O(n)
   Space 
@@ -49,3 +50,10 @@ class Solution {
         return nums;
     }
 }
+
+Complexity
+  Let 'n' be the length of nums
+  Time 
+    O(n)
+  Space 
+    O(n)
