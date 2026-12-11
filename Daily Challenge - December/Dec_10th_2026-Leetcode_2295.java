@@ -23,3 +23,29 @@ Complexity
     O(n)
   Space 
     O(1)
+
+APPROACH II
+  Using HashMap 
+  
+class Solution {
+    public int[] arrayChange(int[] nums, int[][] operations) {
+        int n=nums.length,
+            m=operations.length;
+
+        Map<Integer,Integer> map=new HashMap<>();
+        for(int i=0;i<n;i++){
+            map.put(nums[i],i);
+        }        
+        
+        for(int[] op: operations){
+            int oldval=op[0],
+                newval=op[1];
+            int idx=map.get(oldval);
+            nums[idx]=newval;
+            
+            map.remove(oldval);
+            map.put(newval,idx);
+        }
+        return nums;
+    }
+}
