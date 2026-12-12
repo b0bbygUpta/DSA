@@ -14,3 +14,9 @@ class Solution {
         return 100000L*Math.abs((long)arr[0])*Math.abs((long)arr[1]);
     }
 }
+
+Complexity
+  Time 
+    O(nlogn)
+  Space 
+    O(n)
