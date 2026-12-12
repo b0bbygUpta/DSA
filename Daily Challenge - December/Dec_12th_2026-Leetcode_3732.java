@@ -20,3 +20,24 @@ Complexity
     O(nlogn)
   Space 
     O(n)
+
+APPROACH II 
+  Using Greedy 
+
+class Solution {
+  public long maxProduct(int[] nums) {
+    long max1=0;  // max1 = maximum 
+    long max2=0;   // max2 = second maximum 
+    for(int i: nums){
+      long v=Math.abs((long)i);
+      if(v>max1){
+        max2=max1;
+        max1=v;
+      }else if(v>max2){
+        max2=v;
+      }
+    }
+    return max1*max2*100000L;
+  }
+}
+    
