@@ -13,3 +13,10 @@ class Solution {
         return new String(arr);
     }
 }
+
+
+Complexity
+  Time 
+    O(n)
+  Space 
+    O(n)
