@@ -51,3 +51,9 @@ class Solution {
         return ans.stream().toArray(int[][] :: new);
     }
 }
+
+Complexity
+  Time 
+    O(M.N)
+  Space 
+    O(M.N)
