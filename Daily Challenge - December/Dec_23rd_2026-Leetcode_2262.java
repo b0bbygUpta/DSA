@@ -19,3 +19,9 @@ class Solution {
         return ans;
     }
 }
+
+Complexity
+  Time
+    O(n)
+  Space 
+    O(26) // for array last[26]
