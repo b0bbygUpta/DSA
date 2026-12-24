@@ -2,7 +2,7 @@
 // -- Total Appeal of A String -- 
 
 APPROACH I: 
-  Using Array
+  Using Contribution Method + Array 
   
 class Solution {
 
