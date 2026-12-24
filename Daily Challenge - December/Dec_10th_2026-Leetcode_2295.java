@@ -79,3 +79,9 @@ class Solution {
         return list;
     }
 }
+
+Complexity
+  Time 
+    O(n)
+  Space 
+    O(n)
