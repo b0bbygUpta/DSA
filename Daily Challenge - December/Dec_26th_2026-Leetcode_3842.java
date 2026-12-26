@@ -50,3 +50,9 @@ class Solution {
         return ans;
     }
 }
+
+Complexity
+  Time 
+    O(n+101) = O(n) 
+  Space 
+    O(101) = O(1)
