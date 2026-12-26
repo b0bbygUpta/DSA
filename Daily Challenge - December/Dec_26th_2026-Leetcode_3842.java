@@ -29,3 +29,24 @@ Complexity
     O(n+klogk) or O(nlogn)
   Space 
     O(k)
+
+APPROACH II: 
+  Using boolean[] array
+    
+class Solution {
+    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+        boolean[] test=new boolean[101];
+        for(int i=0;i<bulbs.size();i++){
+            test[bulbs.get(i)]=!test[bulbs.get(i)];
+        }
+        
+        List<Integer> ans=new ArrayList<>();
+        
+        for(int i=0;i<101;i++){
+            if(test[i]){
+                ans.add(i);                 
+            }
+        }        
+        return ans;
+    }
+}
