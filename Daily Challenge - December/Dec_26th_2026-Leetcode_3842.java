@@ -22,3 +22,10 @@ class Solution {
 
     }
 }
+
+Complexity
+  Let k=size of HashSet and n=size of bulbs
+  Time 
+    O(n+klogk) or O(nlogn)
+  Space 
+    O(k)
