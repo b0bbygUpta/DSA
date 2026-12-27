@@ -13,3 +13,9 @@ class Solution {
         else return "Invalid";
     }
 }
+
+Complexity:
+  Time 
+    O(1)
+  Space 
+    O(1)
